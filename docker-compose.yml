@@ -1,0 +1,7 @@
+services:
+  nginx:
+    image: ghcr.io/elbertthamrinmypd/simple-nginx-cicd:latest
+    container_name: nginx-web
+    ports:
+      - "80:80"
+    restart: always
